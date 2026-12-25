@@ -10,7 +10,7 @@
                  [cuid "0.1.2"]
                  [datascript "1.8.1"]
                  [diehard "0.12.1"]
-                 [funcool/promesa "12.1.0-809"]
+                 [funcool/promesa "12.2.0-848"]
                  [org.clojure/core.async "1.9.865"]]
   :plugins [[lein-cloverage "1.2.4"]]
   :repl-options {:init-ns aws-xray-sdk-clj.core}
